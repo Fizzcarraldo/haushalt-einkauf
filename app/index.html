@@ -30,6 +30,9 @@
   .spill{font:700 .72rem/1 var(--sans);padding:.3rem .55rem;border-radius:999px;white-space:nowrap;flex-shrink:0;}
   .spill.cook{background:var(--green-bg);color:var(--green-ink);} .spill.out{background:var(--grey-bg);color:var(--muted);} .spill.rest{background:var(--orange-bg);color:var(--orange);}
   .chev{color:var(--muted);font-size:1rem;flex-shrink:0;width:.7rem;text-align:center;}
+  .pchips{display:flex;gap:.3rem;flex-wrap:wrap;margin:-.1rem 0 .15rem .3rem;}
+  .pchip{font:600 .72rem/1 var(--sans);padding:.22rem .5rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+  .pchip.absent{opacity:.45;text-decoration:line-through;background:var(--grey-bg);color:var(--muted);}
   .classic{display:block;text-align:center;color:var(--blue);font-weight:700;font-size:.85rem;text-decoration:none;margin:1rem 0;}
   /* untere App-Leiste: Primäraktion + app-weiter Assistent */
   .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:linear-gradient(to top,var(--paper) 78%,transparent);padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));}
@@ -66,20 +69,21 @@
 </head>
 <body>
   <div class="wrap">
-    <div class="hd"><h1>🗓️ Unser Essensplan</h1><span class="kw">diese Woche · 14.–20.09. (aus eurer Abstimmung)</span></div>
+    <div class="hd"><h1>🗓️ Unser Essensplan</h1><span class="kw">diese Woche · 05.–11.12.</span></div>
     <p class="sub"><span class="beta">NEUE APP · in Arbeit</span> &nbsp;dieselben Rezepte &amp; Daten wie gewohnt</p>
 
     <div class="card">
       <div class="chd">Diese Woche</div>
+      <p class="cnote" id="folks" style="margin:.15rem 0 .4rem"></p>
       <p class="cnote">Tippe ein Gericht → Rezept (wie gewohnt, inkl. Bring).</p>
       <div class="agenda">
-        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/chili-sin-carne.html"><div class="dd"><span>Mo</span><b>14.09.</b></div><div class="dish">Chili sin Carne</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
-        <div class="dayrow away"><div class="dd"><span>Di</span><b>15.09.</b></div><div class="dish">auswärts / unterwegs</div><span class="spill out">Auswärts</span><span class="chev"></span></div>
-        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/ramen-mit-ei-gemuese.html"><div class="dd"><span>Mi</span><b>16.09.</b></div><div class="dish">Ramen mit Ei &amp; Gemüse</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
-        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/gefuellte-paprika.html"><div class="dd"><span>Do</span><b>17.09.</b></div><div class="dish">Gefüllte Paprika</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
-        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/ratatouille-mit-baguette.html"><div class="dd"><span>Fr</span><b>18.09.</b></div><div class="dish">Ratatouille mit Baguette</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
-        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/ofengemuese-mit-halloumi.html"><div class="dd"><span>Sa</span><b>19.09.</b></div><div class="dish">Ofengemüse mit Halloumi</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
-        <div class="dayrow"><div class="dd"><span>So</span><b>20.09.</b></div><div class="dish">Reste / flexibel</div><span class="spill rest">Reste</span><span class="chev"></span></div>
+        <div class="dayrow away"><div class="dd"><span>Sa</span><b>05.12.</b></div><div class="dish">auswärts / unterwegs</div><span class="spill out">Auswärts</span><span class="chev"></span></div>
+        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/massaman-curry-mit-haehnchen-kartoffeln.html"><div class="dd"><span>So</span><b>06.12.</b></div><div class="dish">Massaman Curry mit Hähnchen &amp; Kartoffeln</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
+        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/rote-linsen-dal-mit-reis.html"><div class="dd"><span>Mo</span><b>07.12.</b></div><div class="dish">Rote-Linsen-Dal mit Reis</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
+        <div class="dayrow away"><div class="dd"><span>Di</span><b>08.12.</b></div><div class="dish">auswärts / unterwegs</div><span class="spill out">Auswärts</span><span class="chev"></span></div>
+        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/gyoza-pfanne-mit-pak-choi-reis.html"><div class="dd"><span>Mi</span><b>09.12.</b></div><div class="dish">Gyoza-Pfanne mit Pak Choi &amp; Reis</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
+        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/tom-kha-gai-thai-kokossuppe-mit-haehnchen.html"><div class="dd"><span>Do</span><b>10.12.</b></div><div class="dish">Tom Kha Gai (Thai-Kokossuppe mit Hähnchen)</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
+        <a class="dayrow" href="https://fizzcarraldo.github.io/haushalt-einkauf/rezepte/ofen-enchiladas-mit-bohnen-haehnchen.html"><div class="dd"><span>Fr</span><b>11.12.</b></div><div class="dish">Ofen-Enchiladas mit Bohnen &amp; Hähnchen</div><span class="spill cook">Kochen</span><span class="chev">›</span></a>
       </div>
     </div>
 
@@ -109,11 +113,56 @@
   (function(){
     var SB=window.SB||{}; var FN=(SB.url||"").replace(/\/$/,"")+"/functions/v1/assistent";
     var H={apikey:SB.key,Authorization:"Bearer "+SB.key,"Content-Type":"application/json"};
+    var HH=(new URLSearchParams(location.search)).get("haushalt")||"default";
+    var REST=(SB.url||"").replace(/\/$/,"")+"/rest/v1/";
+    function sbGet(p){return fetch(REST+p,{headers:{apikey:SB.key,Authorization:"Bearer "+SB.key}}).then(function(r){return r.json();}).catch(function(){return null;});}
+    function esc(s){return (s==null?"":String(s)).replace(/[&<>]/g,function(c){return c==="&"?"&amp;":c==="<"?"&lt;":"&gt;";});}
+    var agendaEl=document.querySelector(".agenda"),folksEl=document.getElementById("folks");
+    function sbPost(p,b){return fetch(REST+p,{method:"POST",headers:{apikey:SB.key,Authorization:"Bearer "+SB.key,"Content-Type":"application/json"},body:JSON.stringify(b)});}
+    function sbDel(p){return fetch(REST+p,{method:"DELETE",headers:{apikey:SB.key,Authorization:"Bearer "+SB.key}});}
+    var CUR_PERS=[],CUR_ABS={},CUR_WOCHE=null;
     var sheet=document.getElementById("sheet"),sback=document.getElementById("sback"),log=document.getElementById("log"),stext=document.getElementById("stext");
     function isoWeek(d){var t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));var day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day+3);var f=new Date(Date.UTC(t.getUTCFullYear(),0,4));var w=1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7);return{jahr:t.getUTCFullYear(),kw:w};}
     function bot(h){var d=document.createElement("div");d.className="msg bot";d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;return d;}
     function me(t){var d=document.createElement("div");d.className="msg me";d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;}
     function chg(c){var d=document.createElement("div");d.className="ccard";var w=c.scope==="woche";d.innerHTML='<div><span class="scope" style="background:'+(w?'var(--orange-bg)':'var(--blue-bg)')+';color:'+(w?'var(--orange)':'var(--blue)')+'">'+(w?"📅 diese Woche":"∞ dauerhaft")+'</span> '+(c.text||"gespeichert")+'</div><div class="cca"><button>↩︎ Rückgängig</button><button>'+(w?"→ dauerhaft":"→ nur diese Woche")+'</button></div>';log.appendChild(d);log.scrollTop=log.scrollHeight;}
+    function renderAgenda(days){
+      if(!days||!days.length)return;
+      agendaEl.innerHTML=days.map(function(d){
+        var dish=d.dinner||"",low=dish.toLowerCase();
+        var away=low.indexOf("ausw")>=0||low.indexOf("unterwegs")>=0,rest=low.indexOf("reste")>=0;
+        var status=away?"Auswärts":(rest?"Reste":"Kochen"),scls=away?"out":(rest?"rest":"cook");
+        var tag=d.tag||"";
+        var chips=CUR_PERS.map(function(p){
+          var ab=CUR_ABS[p.id+"|"+tag]?1:0;
+          return '<button class="pchip'+(ab?' absent':'')+'" data-person="'+p.id+'" data-day="'+esc(tag)+'" data-absent="'+ab+'">'+esc(p.name)+'</button>';
+        }).join("");
+        return '<div class="dayrow'+(away?' away':'')+'" data-store="1"><div class="dd"><span>'+esc(tag)+'</span><b>'+esc(d.date||"")+'</b></div><div class="dish">'+esc(away?"auswärts / unterwegs":dish)+'</div><span class="spill '+scls+'">'+status+'</span><span class="chev"></span></div>'
+          +'<div class="pchips">'+chips+'</div>';
+      }).join("");
+    }
+    function loadWeek(){
+      var w=isoWeek(new Date());
+      sbGet("wochen?select=id,plan,status&haushalt=eq."+encodeURIComponent(HH)+"&jahr=eq."+w.jahr+"&kw=eq."+w.kw).then(function(rows){
+        var wk=rows&&rows[0]; CUR_WOCHE=wk?wk.id:null;
+        var days=wk&&wk.plan&&wk.plan.days?wk.plan.days:null;
+        Promise.all([
+          sbGet("personen?select=id,name,rolle&haushalt=eq."+encodeURIComponent(HH)+"&order=sort"),
+          CUR_WOCHE?sbGet("woche_ereignisse?select=person_id,wochentag,typ&woche_id=eq."+encodeURIComponent(CUR_WOCHE)+"&typ=eq.abwesenheit"):Promise.resolve([])
+        ]).then(function(res){
+          CUR_PERS=Array.isArray(res[0])?res[0]:[];
+          CUR_ABS={};(Array.isArray(res[1])?res[1]:[]).forEach(function(e){if(e.wochentag)CUR_ABS[e.person_id+"|"+e.wochentag]=true;});
+          if(folksEl&&CUR_PERS.length)folksEl.textContent="👥 "+CUR_PERS.map(function(p){return p.name+(p.rolle==="kind"?" (Kind)":"");}).join(", ");
+          if(days)renderAgenda(days);
+        });
+      });
+    }
+    function togglePresence(pid,tag,isAbsent){
+      if(!CUR_WOCHE||!pid||!tag)return;
+      var f="woche_ereignisse?woche_id=eq."+encodeURIComponent(CUR_WOCHE)+"&person_id=eq."+encodeURIComponent(pid)+"&wochentag=eq."+encodeURIComponent(tag)+"&typ=in.(abwesenheit,anwesenheit)";
+      sbDel(f).then(function(){if(!isAbsent){return sbPost("woche_ereignisse",{woche_id:CUR_WOCHE,person_id:pid,gast_name:"",typ:"abwesenheit",wochentag:tag,text:"",haushalt:HH,quelle:"manuell"});}}).then(function(){loadWeek();});
+    }
+    agendaEl.addEventListener("click",function(e){var c=e.target.closest&&e.target.closest(".pchip");if(!c)return;togglePresence(c.getAttribute("data-person"),c.getAttribute("data-day"),c.getAttribute("data-absent")==="1");});
     var hist=[],seeded=false;
     function open(){sheet.classList.add("open");sback.classList.add("open");if(!seeded){seeded=true;bot("🧑‍🍳 Sag mir, was <b>diese Woche</b> anders ist – ich pass den Plan an. Z.&nbsp;B. „Freitag kommt Besuch\".");}}
     function close(){sheet.classList.remove("open");sback.classList.remove("open");}
@@ -124,12 +173,13 @@
     function send(){var t=(stext.value||"").trim();if(!t)return;me(t);hist.push({role:"user",content:t});stext.value="";
       var ty=document.createElement("div");ty.className="msg bot typing";ty.innerHTML="<span></span><span></span><span></span>";log.appendChild(ty);log.scrollTop=log.scrollHeight;
       var w=isoWeek(new Date());
-      fetch(FN,{method:"POST",headers:H,body:JSON.stringify({messages:hist,scope:"woche",jahr:w.jahr,kw:w.kw})})
+      fetch(FN,{method:"POST",headers:H,body:JSON.stringify({messages:hist,scope:"woche",jahr:w.jahr,kw:w.kw,haushalt:HH})})
         .then(function(r){return r.json();}).then(function(res){ty.remove();
-          if(res.error){bot("⚠️ "+res.error);return;} bot(res.reply||"Erledigt.");hist.push({role:"assistant",content:res.reply||""});(res.changes||[]).forEach(chg);})
+          if(res.error){bot("⚠️ "+res.error);return;} bot(res.reply||"Erledigt.");hist.push({role:"assistant",content:res.reply||""});(res.changes||[]).forEach(chg);loadWeek();})
         .catch(function(){ty.remove();bot("⚠️ offline");});}
     document.getElementById("ssend").addEventListener("click",send);
     stext.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();send();}});
+    loadWeek();
   })();
 </script>
 </body>
