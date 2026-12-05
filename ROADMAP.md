@@ -1,44 +1,36 @@
-# HaushaltOS — Product Roadmap
+# Unser gemeinsamer Weg zu einem entspannteren Haushalt
 
-**Weniger organisieren. Besser essen. Mehr gemeinsam genießen.**
+**Weniger Stress. Gesund und lecker essen. Mehr Zeit füreinander.**
 
-## Vision
-Ein personalisiertes Haushaltsbetriebssystem, das Ernährung, Einkauf, Lagerung, Zubereitung und Aufgabenverteilung zu einem lernenden Versorgungsprozess verbindet. Ziel ist weniger mentale Organisationsarbeit, nicht mehr Verwaltungsaufwand.
+Wir wollen regelmäßig gutes Essen bekommen, ohne ständig Einkauf, Kochen und Vorbereitung organisieren zu müssen. Die Verantwortung soll fair verteilt sein. Wir entwickeln gemeinsam ein System, das zu unserem tatsächlichen Alltag passt.
 
-## Problem und Nutzenversprechen
-Fragmentierte Rezept-, Einkaufs- und Aufgabenlösungen überlassen die Koordination dem Haushalt. HaushaltOS verbindet Entscheidungen mit ihrer praktischen Ausführung und berücksichtigt Genuss, ausgewogene Ernährung, verfügbare Zeit, Geräte, Bestände und Haltbarkeit. Der initiale Anwendungsfall ist ein Zweipersonenhaushalt mit unterschiedlichen Vorlieben und Essensorten. Persönliche Gesundheitsdaten bleiben privat.
+## Roadmap bis Ostern 2027
 
-## Roadmap
-| Phase | Nutzenversprechen | Deliverables | Exit-Kriterium |
+| Bis wann? | Meilenstein | Was wollen wir erreichen? | Woran erkennen wir den Erfolg? |
 |---|---|---|---|
-| 1 — Structured Household (MVP / v0.1) | Verlässliche Grundversorgung | Gemeinsame Menüfreigabe, Portionsbilanz, Einkaufsliste, Sonntagsbrunch, Meal Prep, Lager- und Auftauplan, Rollen | Eine Woche praktisch erprobt, Abweichungen und Feedback dokumentiert |
-| 2 — Connected Household (v0.2) | Ein durchgängiger Workflow statt manueller Übertragungen | Rezeptdatenmodell, aggregierte Mengen und Packungsgrößen, Bestandsabzug, Bring-Import, Tagesaufgaben | Eine freigegebene Woche erzeugt konsistente Einkaufsliste und Ablaufplan; Import am Mobilgerät geprüft |
-| 3 — Adaptive Household (v0.3) | Planung passt sich tatsächlichem Verbrauch an | Individuelle Präferenzen, Portionen, Aufwärmqualität, Feedback, Verbrauchs- und Restedaten, Rezeptbewertung | Mindestens drei Wochen mit dokumentierten Anpassungen; beide akzeptieren die Vorschläge |
-| 4 — Intelligent Household (v0.4) | Proaktive Unterstützung statt reaktiver Organisation | Haltbarkeitsprüfung, Verbrauchsprioritäten, Auftauerinnerungen, flexible Ersatzgerichte, Bestandsprognosen | Geplante Änderungen lösen konsistente Mengen- und Aufgabenupdates aus; keine ungeprüften Haltbarkeitsannahmen |
-| 5 — Autonomous Household (v1.0) | Weitgehend selbstorganisierte Versorgung unter menschlicher Kontrolle | Automatischer Wochenentwurf, Freigabe, Einkaufsexport, tägliche Unterstützung, kontinuierliches Review | Regelbetrieb über vier Wochen; Freigabe und Ausnahmen bleiben beim Haushalt; messbar weniger Organisationszeit als im Pilot |
+| 12.12.2026 | Eine funktionierende Woche | Ersten Wochenplan, Brunch, Meal Prep, Kühlschrankorganisation testen | Tatsächliche Mahlzeiten, Aufwand, Reste und Schwierigkeiten gemeinsam besprochen |
+| 31.12.2026 | Gemeinsamen Rhythmus finden | Sonntagsbrunch, Vorkochen, faire Aufgaben, Schulverpflegung etablieren | Beide kennen ihre Aufgaben; mindestens zwei Wochenabläufe erprobt, Feiertage flexibel behandeln |
+| 31.01.2027 | Essen, das uns beiden schmeckt | Lieblingsgerichte sammeln, Portionsgrößen und Aufwärmqualität erproben | Mindestens zehn gemeinsam akzeptierte Gerichte, darunter fünf transport- und mikrowellengeeignete Optionen |
+| 28.02.2027 | Weniger Nachdenken und Organisieren | Wochenplan, Mengen, Vorräte, Bring-Export und Tagesaufgaben verbinden; Auftauerinnerungen testen | Ein freigegebener Wochenplan erzeugt eine konsistente Einkaufsliste und Aufgaben; Import getestet |
+| 28.03.2027 (Ostern) | Entspannter, funktionierender Alltag | Automatischer Wochenentwurf, gemeinsame Freigabe, flexible Änderungen, Lager- und Verbrauchsplanung | Vier Wochen Regelbetrieb angestrebt; deutlich weniger Organisationszeit, beide zufrieden, Versorgung verlässlich |
 
-Phasen sind abhängig von der Praxiserprobung, keine verbindlichen Liefertermine. Externe Integrationen hängen von Berechtigungen und verfügbaren Schnittstellen ab.
+Die Termine sind gemeinsame Zieltermine, keine garantierten Liefertermine oder Verpflichtungen. Die Feiertage und Schulferien dürfen den Ablauf verändern. Abhängigkeiten von technischen Schnittstellen bleiben bestehen.
 
-## MECE-Backlog
-Die sieben Arbeitsbereiche in [Haushaltssystem-Projekt.md](Haushaltssystem-Projekt.md) bleiben die operative Struktur: Anforderungen, Planung, Einkauf, Lagerung, Produktion, Ausführung, Evaluation. Automatisierung ist eine Querschnittsfunktion. Die Roadmap gruppiert deren Ergebnisse nach zunehmendem Nutzwert.
+## Was uns wichtig ist
+- Leckeres und ausgewogenes Essen, keine pauschalen Kalorienziele; kleine Portionen mit Möglichkeit zum Nachnehmen.
+- Frühstück schnell und flexibel; Schulmittagessen fertig mitnehmen, kalt essen oder in der Mikrowelle erwärmen.
+- Sonntag gemeinsam genießen und vorkochen; unter der Woche weniger Aufwand.
+- Weniger Lebensmittel wegwerfen, vorhandene Vorräte nutzen und Haltbarkeit berücksichtigen.
+- Faire Aufgabenverteilung, keine zusätzliche Verwaltungslast.
+- Persönliche Gesundheitsinformationen privat halten.
 
-## Erfolgsmessung
-- Aktive Organisationszeit pro Woche (Pilot-Baseline erfassen; Zielhypothese: mindestens 50 % Reduktion bis v1.0).
-- Anteil tatsächlich genutzter geplanter Mahlzeiten (Zielhypothese: mindestens 80 %, spontane Änderungen sind zulässig).
-- Ungeplante Nachkäufe und entsorgte Lebensmittel (Trend gegenüber Baseline reduzieren).
-- Genuss, Alltagstauglichkeit und Fairness: beide bewerten separat auf einer Skala von 1–5 (Zielhypothese: mindestens 4).
-- Verlässliche verfügbare Mahlzeiten, ohne ausfallende Mahlzeiten oder zu geringe Ernährung als Erfolg zu werten.
+## Wie wir feststellen, ob es besser wird
+Jede Woche fünf bis zehn Minuten gemeinsam besprechen: Was hat geschmeckt? Was war zu aufwendig? Was blieb übrig? War die Versorgung zuverlässig? War die Arbeit fair verteilt? Höchstens drei Verbesserungen für die nächste Woche auswählen.
 
-Ziele sind Hypothesen, keine gemessenen Ergebnisse. Wöchentlich höchstens drei Verbesserungen nach PDCA.
+Zielhypothesen bis Ostern: Organisationszeit gegenüber dem ersten Test um etwa die Hälfte reduzieren; mindestens 80 % der geplanten Mahlzeiten tatsächlich nutzen (spontane Änderungen sind erlaubt); beide bewerten Genuss, Alltagstauglichkeit und Fairness mit mindestens 4 von 5 Punkten; weniger ungeplante Nachkäufe und Lebensmittelabfälle. Keine dieser Zahlen ist bereits gemessen. Ausgelassene Mahlzeiten oder zu geringe Ernährung gelten nicht als Erfolg.
 
-## Aktueller Stand — 05.12.2026
-Phase 1 im Test, nicht abgeschlossen. Gemeinsame Präferenzen, Brunch, kleinere Portionen, Bolognese-Meal-Prep und Lagerlogik geplant. Der letzte Einkauf wurde auf Brunch und Bolognese begrenzt; restliche Wochenversorgung nicht bestätigt. Bring-Import nicht validiert. GitHub-Dokumentation erfolgreich versioniert.
+## Aktueller Stand (05.12.2026)
+Erster Praxistest vorbereitet, noch nicht abgeschlossen. Einkauf zuletzt auf Brunch und Bolognese begrenzt; übrige Wochenversorgung noch nicht bestätigt. Bring-Import noch nicht validiert. GitHub-Dokumentation versioniert.
 
-## Nächste Schritte
-1. Sonntagsprozess praktisch testen und Aufwand/Portionen erfassen.
-2. Restliche Wochenversorgung mit tatsächlichen Beständen abgleichen.
-3. Wochenreview durchführen und maximal drei Änderungen priorisieren.
-4. Danach konsistente Rezept-/Mengenstruktur und Bring-Integration entwickeln.
-
-## 30-Sekunden-Pitch
-HaushaltOS macht aus fragmentierten Rezepten, Einkaufslisten und Aufgaben ein zusammenhängendes Versorgungssystem. Es plant nach Geschmack, Alltag und vorhandenen Ressourcen, verbindet Einkauf mit Lagerung und Zubereitung und verbessert sich durch reale Rückmeldungen. Wir starten mit einem praktisch erprobten Wochenprozess und automatisieren schrittweise die Koordination – bei jederzeitiger menschlicher Freigabe. Der Nutzen: weniger mentale Belastung, weniger Verschwendung und mehr verlässlich verfügbare, genussvolle Mahlzeiten.
+## Für die technische Umsetzung
+Die sieben Arbeitsbereiche und 18 Aufgaben bleiben in [Haushaltssystem-Projekt.md](Haushaltssystem-Projekt.md) dokumentiert. Die Roadmap beschreibt den Nutzen im Alltag, der Backlog die konkreten Arbeitsschritte. Technische Phasen: strukturierter Wochenprozess, verbundene Werkzeuge, Lernen aus Rückmeldungen, proaktive Unterstützung, weitgehend automatisierte Koordination mit menschlicher Freigabe. Ein separates GitHub-Projects-Board ist noch nicht angelegt.
