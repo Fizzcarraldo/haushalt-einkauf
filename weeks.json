@@ -183,5 +183,43 @@
         "dinner": "Reste / flexibel"
       }
     ]
+  },
+  {
+    "id": "2026-12-05",
+    "label": "05.12.",
+    "url": "https://fizzcarraldo.github.io/haushalt-einkauf/wochen/2026-12-05/",
+    "forecast": 47,
+    "days": [
+      {
+        "date": "Sa 05.12.",
+        "dinner": "🍽️ auswärts / unterwegs (Johannas Party)"
+      },
+      {
+        "date": "So 06.12.",
+        "dinner": "Pilz-Risotto",
+        "lunch": "Brunch: Shakshuka mit Avocado"
+      },
+      {
+        "date": "Mo 07.12.",
+        "dinner": "Rote-Linsen-Dal mit Reis"
+      },
+      {
+        "date": "Di 08.12.",
+        "dinner": "🍽️ auswärts / unterwegs",
+        "lunch": "auswärts"
+      },
+      {
+        "date": "Mi 09.12.",
+        "dinner": "Hähnchen-Fajitas"
+      },
+      {
+        "date": "Do 10.12.",
+        "dinner": "Kürbissuppe mit Kichererbsen"
+      },
+      {
+        "date": "Fr 11.12.",
+        "dinner": "Ofengemüse mit Halloumi"
+      }
+    ]
   }
 ]
